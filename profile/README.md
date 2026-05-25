@@ -1,6 +1,6 @@
 # 🦀 rust-ptbr
 
-**Traduções da documentação oficial do Rust para o Português do Brasil — com compromisso de longo prazo.**
+**Traduções da documentação oficial do Rust para o Português do Brasil (com compromisso de longo prazo).**
 
 ---
 
@@ -8,7 +8,7 @@
 
 Porque as anteriores pararam.
 
-Não por falta de boa vontade — mas por falta de estrutura. Voluntários aparecem animados, traduzem alguns capítulos e somem. O projeto fica desatualizado. Novos voluntários chegam, não sabem por onde começar, e o ciclo se repete.
+Não por falta de boa vontade, mas por falta de estrutura. Voluntários aparecem animados, traduzem alguns capítulos e somem. O projeto fica desatualizado. Novos voluntários chegam, não sabem por onde começar, e o ciclo se repete.
 
 Esta organização existe para quebrar esse ciclo.
 
