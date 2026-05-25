@@ -33,4 +33,25 @@ Quer votar no que vem a seguir? Abra ou reaja a uma issue com a label `quero-iss
 
 ## Como contribuir
 
-Você não precisa ser expert em Rust. As contribuições mais valiosas são revisão de português, consistência com o glossário e atualização de trechos desatualizados.
+Você não precisa ser expert em Rust para ajudar. As contribuições mais valiosas são:
+- **Revisar** traduções já feitas: erros de português, clareza, aderência ao glossário
+- **Votar** em prioridades abrindo ou reagindo a issues com `quero-isso`
+- **Reportar** trechos desatualizados em relação ao inglês
+- **Tornar-se mantenedor** de um repositório que você usa e quer ver bem cuidado
+
+---
+
+## Licença
+
+Todo o conteúdo segue a mesma licença do original: [MIT](LICENSE-MIT) / [Apache 2.0](LICENSE-APACHE), mesma política que [rust-lang.org](https://rust-lang.org/).
+
+---
+
+<p align="center">
+  Feito com 🦀 pela comunidade brasileira de Rust
+  <br>
+  <a href="./GOVERNANCE.md">Governança</a> ·
+  <a href="./GLOSSARY.md">Glossário</a> ·
+  <a href="./CONTRIBUTING.md">Como contribuir</a>
+</p>
+
