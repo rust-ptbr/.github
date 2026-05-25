@@ -18,14 +18,14 @@ Esta organização existe para quebrar esse ciclo.
 
 Traduzimos **toda a documentação oficial do [rust-lang.org](https://rust-lang.org/)**, priorizando pelo que a comunidade mais precisa. Qualquer pessoa pode votar abrindo ou reagindo a uma issue de priorização.
 
-| Projeto | Status |
-|---|---|
-| 📖 [The Book](https://github.com/rust-ptbr/book) | 🟡 Em andamento |
-| 🧪 Rust by Example | ⚪ Na fila |
-| 📐 The Reference | ⚪ Na fila |
-| ☠️ The Rustonomicon | ⚪ Na fila |
-| 📦 The Cargo Book | ⚪ Na fila |
-| ⚡ The Async Book | ⚪ Na fila |
+| Projeto | Repositório | Status |
+|---|---|---|
+| 📖 [The Book](https://github.com/rust-ptbr/book) | https://github.com/rust-ptbr/book | 🟡 Em andamento |
+| 🧪 Rust by Example | ⚪ Na fila | ⚪ Na fila |
+| 📐 The Reference | ⚪ Na fila | ⚪ Na fila |
+| ☠️ The Rustonomicon | ⚪ Na fila | ⚪ Na fila |
+| 📦 The Cargo Book | ⚪ Na fila | ⚪ Na fila |
+| ⚡ The Async Book | ⚪ Na fila | ⚪ Na fila |
 
 Quer votar no que vem a seguir? Abra ou reaja a uma issue com a label `quero-isso`.
 
