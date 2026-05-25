@@ -20,7 +20,7 @@ Traduzimos **toda a documentação oficial da `rust-lang`**, priorizando pelo qu
 
 | Projeto | Status |
 |---|---|
-| 📖 [The Book](https://github.com/rust-ptbr/the-book) | 🟡 Em andamento |
+| 📖 [The Book](https://github.com/rust-ptbr/book) | 🟡 Em andamento |
 | 🧪 Rust by Example | ⚪ Na fila |
 | 📐 The Reference | ⚪ Na fila |
 | ☠️ The Rustonomicon | ⚪ Na fila |
