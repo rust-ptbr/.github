@@ -16,7 +16,7 @@ Esta organização existe para quebrar esse ciclo.
 
 ## Escopo
 
-Traduzimos **toda a documentação oficial da `rust-lang`**, priorizando pelo que a comunidade mais precisa. Qualquer pessoa pode votar abrindo ou reagindo a uma issue de priorização.
+Traduzimos **toda a documentação oficial do [rust-lang.org](https://rust-lang.org/)`**, priorizando pelo que a comunidade mais precisa. Qualquer pessoa pode votar abrindo ou reagindo a uma issue de priorização.
 
 | Projeto | Status |
 |---|---|
