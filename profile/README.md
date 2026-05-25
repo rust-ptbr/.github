@@ -33,4 +33,4 @@ Quer votar no que vem a seguir? Abra ou reaja a uma issue com a label `quero-iss
 
 ## Como contribuir
 
-Você não precisa ser expert em Rust — as contribuições mais valiosas são revisão de português, consistência com o glossário e atualização de trechos desatualizados.
+Você não precisa ser expert em Rust. As contribuições mais valiosas são revisão de português, consistência com o glossário e atualização de trechos desatualizados.
